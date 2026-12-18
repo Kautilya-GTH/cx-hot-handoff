@@ -1,0 +1,53 @@
+{
+  "_note": "Synthetic data. Every company, person, deal and call below is invented.",
+  "accounts": [
+    {"account_id": "ACC-001", "name": "Northwind Logistics", "segment": "Mid-market", "csm": "csm.priya"},
+    {"account_id": "ACC-002", "name": "Harbor Lane Foods", "segment": "Enterprise", "csm": null},
+    {"account_id": "ACC-003", "name": "Acme Field Services", "segment": "SMB", "csm": "csm.dan"}
+  ],
+  "contacts": [
+    {"contact_id": "C-11", "account_id": "ACC-001", "name": "Maya Chen", "title": "Head of Operations", "primary": true},
+    {"contact_id": "C-21", "account_id": "ACC-002", "name": "Leo Martins", "title": "IT Director", "primary": true},
+    {"contact_id": "C-31", "account_id": "ACC-003", "name": "Sam Okafor", "title": "Owner", "primary": true}
+  ],
+  "opportunities": [
+    {"opportunity_id": "OPP-1001", "account_id": "ACC-001", "name": "Northwind - Dispatch rollout",
+     "stage": "Discovery", "amount": 48000, "owner": "ae.rosa", "close_date": "2026-03-31",
+     "contract_term_months": 12, "entitlements": "Business plan, 60 seats", "billing_frequency": "annual",
+     "crm_notes": "Wants dispatch + driver check-in in one app. Pilot with two depots first."},
+    {"opportunity_id": "OPP-1002", "account_id": "ACC-002", "name": "Harbor Lane - Food safety logs",
+     "stage": "Negotiation", "amount": 120000, "owner": "ae.kim", "close_date": "2026-02-28",
+     "contract_term_months": 24, "entitlements": "Enterprise plan, 300 seats", "billing_frequency": "quarterly",
+     "crm_notes": "Legal reviewing data residency. Needs SSO before go-live."},
+    {"opportunity_id": "OPP-1003", "account_id": "ACC-003", "name": "Acme - Job tracking",
+     "stage": "Proposal", "amount": 9000, "owner": "ae.rosa", "close_date": "2026-02-15",
+     "contract_term_months": 12, "entitlements": "Team plan, 10 seats", "billing_frequency": "monthly",
+     "crm_notes": "Price sensitive. Replacing spreadsheets."}
+  ],
+  "calls": [
+    {"call_id": "CALL-501", "opportunity_id": "OPP-1001", "date": "2026-01-20", "lines": [
+      {"t": "00:02:10", "speaker": "Maya Chen", "text": "Our scope for phase one is dispatch and driver check-in for two depots, about 40 users."},
+      {"t": "00:07:45", "speaker": "ae.rosa", "text": "We will include a two-week guided onboarding with your ops leads."},
+      {"t": "00:11:30", "speaker": "Maya Chen", "text": "We need an integration with our telematics API so check-ins match vehicle data."},
+      {"t": "00:15:05", "speaker": "Maya Chen", "text": "We are assuming drivers can use their own phones."},
+      {"t": "00:18:40", "speaker": "Maya Chen", "text": "My concern is the night shift; supervisors there are not sure about another tool."},
+      {"t": "00:21:00", "speaker": "ae.rosa", "text": "Great, let's catch up next week."}
+    ]},
+    {"call_id": "CALL-502", "opportunity_id": "OPP-1001", "date": "2026-02-03", "lines": [
+      {"t": "00:01:30", "speaker": "ae.rosa", "text": "We committed to a template for proof-of-delivery photos."},
+      {"t": "00:05:20", "speaker": "Maya Chen", "text": "Phase two would roll out to the remaining six depots in Q3."},
+      {"t": "00:09:10", "speaker": "Maya Chen", "text": "Open question: who owns the data migration from the old dispatch spreadsheet?"}
+    ]},
+    {"call_id": "CALL-601", "opportunity_id": "OPP-1002", "date": "2026-01-28", "lines": [
+      {"t": "00:03:00", "speaker": "Leo Martins", "text": "Go-live requires SSO with our identity provider and audit logs for every edit."},
+      {"t": "00:08:15", "speaker": "ae.kim", "text": "We promised a dedicated implementation consultant for the first 60 days."},
+      {"t": "00:12:40", "speaker": "Leo Martins", "text": "The scope is food safety logs across 25 kitchens, roughly 300 users."},
+      {"t": "00:16:20", "speaker": "Leo Martins", "text": "Risk: data residency sign-off from legal is still pending."},
+      {"t": "00:19:55", "speaker": "Leo Martins", "text": "We assume temperature sensors can push readings through the API every 15 minutes."}
+    ]},
+    {"call_id": "CALL-701", "opportunity_id": "OPP-1003", "date": "2026-01-30", "lines": [
+      {"t": "00:02:45", "speaker": "Sam Okafor", "text": "Scope is simple: replace our job tracking spreadsheet for 8 technicians."},
+      {"t": "00:06:10", "speaker": "Sam Okafor", "text": "Blocker: we need it working before the spring season in March."}
+    ]}
+  ]
+}
