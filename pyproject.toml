@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cx-hot-handoff"
+name = "cx-doc-handover-automation"
 version = "0.1.0"
 description = "Turns late-stage deal context into a reviewed onboarding brief for Customer Success (synthetic data)"
 readme = "README.md"

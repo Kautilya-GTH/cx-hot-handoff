@@ -1,4 +1,4 @@
-# CX hot hand-off
+# CX doc handover automation
 
 **Turns late-stage deal context into a reviewed onboarding brief, so Customer Success doesn't start from scratch.**
 
